@@ -1,0 +1,14 @@
+Feature,Importance
+Precipitation,0.23011514143770545
+RelativeHumidity,0.10785736673083415
+WindSpeed,0.09994676939151695
+SolarRadiation,0.09945020958853196
+DewPoint,0.09353426784991134
+MaxTemperature,0.09010834589021251
+MinTemperature,0.08402692334498266
+SurfacePressure,0.08217818087909136
+MeanTemperature,0.07688351652938667
+MonsoonSeason_Southwest Monsoon,0.011078472353677987
+MonsoonSeason_Northeast Monsoon,0.009973009990268934
+MonsoonSeason_Second Inter-monsoon,0.00854561172932657
+MonsoonSeason_First Inter-monsoon,0.006302184284553385
